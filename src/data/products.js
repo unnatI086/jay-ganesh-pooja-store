@@ -1,0 +1,676 @@
+export const CATEGORIES = [
+  {
+    id: 'all',
+    name: 'All Essentials',
+    shortName: 'All',
+    description: 'Pure temple-grade samagri, brassware, incense, and complete ritual kits.',
+    image: '/images/pooja-kit-box.jpg',
+  },
+  {
+    id: 'Daily Pooja Samagri',
+    name: 'Daily Pooja Samagri',
+    shortName: 'Daily Pooja Samagri',
+    description: 'Pure kumkum, haldi, chandan, Bhimseni camphor, cotton wicks & A2 ghee.',
+    image: '/images/kumkum-haldi-chandan.jpg',
+  },
+  {
+    id: 'Incense & Dhoop',
+    name: 'Incense & Dhoop',
+    shortName: 'Incense & Dhoop',
+    description: 'Charcoal-free Mysore sandalwood agarbatti, dhoop cones & sambrani cups.',
+    image: '/images/incense-dhoop.jpg',
+  },
+  {
+    id: 'Brass Diyas & Idols',
+    name: 'Brass Diyas & Idols',
+    shortName: 'Brass Diyas & Idols',
+    description: 'Hand-cast antique brass Ganesha idols, aarti thalis & mangal kalash.',
+    image: '/images/brass-aarti-thali.jpg',
+  },
+  {
+    id: 'Complete Pooja Kits',
+    name: 'Complete Pooja Kits',
+    shortName: 'Complete Pooja Kits',
+    description: 'Pandit-approved boxes for Ganesh, Satyanarayan, Griha Pravesh & Diwali.',
+    image: '/images/pooja-kit-box.jpg',
+  },
+]
+
+export const PRODUCTS = [
+  // ——— DAILY POOJA SAMAGRI (7 items) ———
+  {
+    id: 'pure-haldi-kumkum',
+    name: 'Pure Haldi-Based Kumkum',
+    subtitle: 'Skin-Safe Crimson Tilak Powder',
+    category: 'Daily Pooja Samagri',
+    price: 120,
+    mrp: 155,
+    weight: '100g',
+    rating: 4.9,
+    reviews: 318,
+    popularity: 95,
+    badge: 'Bestseller',
+    featured: true,
+    origin: 'Nashik & Erode',
+    image: '/images/kumkum-haldi-chandan.jpg',
+    description:
+      'Traditionally crafted from sun-dried Salem turmeric root and natural food-grade lime. Deep, vibrant crimson with zero lead, chalk fillers, or synthetic red dyes — gentle for daily forehead tilak and auspicious offerings.',
+    includedItems: [
+      'Airtight resealable pouch of natural Haldi Kumkum',
+      'Small brass-toned scoop inside 250g & 500g packs',
+    ],
+    variants: [
+      { label: '100g', price: 120, mrp: 155 },
+      { label: '250g', price: 270, mrp: 349 },
+      { label: '500g', price: 490, mrp: 649 },
+    ],
+    purityNotes: ['Lead-free & skin-safe', 'Made from pure turmeric', 'Zero artificial dyes'],
+    howToUse:
+      'Apply gently for daily tilak, Haldi-Kunku ceremonies, or offering at the feet of deities. Store dry and sealed.',
+  },
+  {
+    id: 'salem-turmeric-haldi',
+    name: 'Salem Golden Turmeric Haldi',
+    subtitle: 'High-Curcumin Sacred Pooja Powder',
+    category: 'Daily Pooja Samagri',
+    price: 95,
+    mrp: 125,
+    weight: '100g',
+    rating: 4.8,
+    reviews: 244,
+    popularity: 86,
+    badge: 'Pure',
+    featured: false,
+    origin: 'Erode, Tamil Nadu',
+    image: '/images/kumkum-haldi-chandan.jpg',
+    description:
+      'Single-origin golden turmeric milled cool in small batches to preserve its vibrant auspicious hue and earthy temple fragrance. Essential for Ganpati, Lakshmi, and daily kalash pooja.',
+    includedItems: ['Freshly milled high-curcumin Salem pooja haldi'],
+    variants: [
+      { label: '100g', price: 95, mrp: 125 },
+      { label: '250g', price: 215, mrp: 280 },
+      { label: '500g', price: 395, mrp: 520 },
+    ],
+    purityNotes: ['High curcumin aroma', 'Unpolished whole roots', 'Zero starch fillers'],
+    howToUse:
+      'Use dry for rangoli and mandir offerings or mix a pinch with water to draw sacred Swastik symbols on your kalash and doorway.',
+  },
+  {
+    id: 'mysore-chandan-tilak',
+    name: 'Mysore White Chandan Powder',
+    subtitle: 'Saffron-Infused Cooling Tilak Paste Base',
+    category: 'Daily Pooja Samagri',
+    price: 225,
+    mrp: 290,
+    weight: '50g',
+    rating: 4.9,
+    reviews: 192,
+    popularity: 88,
+    badge: 'Sacred Pure',
+    featured: true,
+    origin: 'Mysuru, Karnataka',
+    image: '/images/kumkum-haldi-chandan.jpg',
+    description:
+      'Fine, cooling sandalwood heartwood powder delicately kissed with authentic Kashmiri saffron strands. Smooth-textured for effortless morning tilak and serene temple aroma during meditation.',
+    includedItems: ['Sealed glass-lined pack of saffron-infused Mysore Chandan'],
+    variants: [
+      { label: '50g', price: 225, mrp: 290 },
+      { label: '100g', price: 420, mrp: 540 },
+      { label: '250g', price: 980, mrp: 1250 },
+    ],
+    purityNotes: ['Pure sandalwood aroma', 'Infused with saffron', 'Cooling & gentle on skin'],
+    howToUse:
+      'Blend a pinch with a few drops of rose water or Gangajal on a clean plate to form a silky tilak paste.',
+  },
+  {
+    id: 'pure-bhimseni-camphor',
+    name: 'Pure Bhimseni Kapoor (Camphor)',
+    subtitle: 'Zero-Residue Crystalline Aarti Flakes',
+    category: 'Daily Pooja Samagri',
+    price: 199,
+    mrp: 259,
+    weight: '100g',
+    rating: 4.9,
+    reviews: 412,
+    popularity: 97,
+    badge: 'Bestseller',
+    featured: true,
+    origin: 'Dehradun Botanicals',
+    image: '/images/havan-samagri.jpg',
+    description:
+      '100% pine-derived translucent crystalline Bhimseni camphor — completely free of synthetic paraffin or soot. Lights instantly, burns bright with a calming woody freshness, and leaves zero black ash residue on your brass aarti plate.',
+    includedItems: ['Airtight freshness pouch / jar of pure Bhimseni crystals'],
+    variants: [
+      { label: '100g', price: 199, mrp: 259 },
+      { label: '250g', price: 449, mrp: 590 },
+      { label: '500g', price: 849, mrp: 1120 },
+    ],
+    purityNotes: ['100% pine-derived', 'Burns clean, zero soot', 'Calming natural aroma'],
+    howToUse:
+      'Place a small crystal on your brass camphor aarti spoon and ignite gently. Keep jar tightly closed after use to prevent evaporation.',
+  },
+  {
+    id: 'handmade-cotton-phool-batti',
+    name: 'Handmade Cotton Phool Batti Wicks',
+    subtitle: 'Pure Long-Burning Unbleached Wicks',
+    category: 'Daily Pooja Samagri',
+    price: 85,
+    mrp: 115,
+    weight: '100 pcs',
+    rating: 4.8,
+    reviews: 276,
+    popularity: 84,
+    badge: 'Daily Staple',
+    featured: false,
+    origin: 'Wardha Women’s Collective',
+    image: '/images/cow-ghee.jpg',
+    description:
+      'Hand-rolled from soft, unbleached Indian raw cotton by skilled women artisans. Tightly twisted stems stand upright easily in brass or clay diyas, absorbing ghee evenly for a steady, golden flame.',
+    includedItems: ['Zip-locked moisture-free pack of handmade cotton phool battis'],
+    variants: [
+      { label: '100 pcs', price: 85, mrp: 115 },
+      { label: '250 pcs', price: 195, mrp: 260 },
+      { label: '500 pcs', price: 360, mrp: 480 },
+    ],
+    purityNotes: ['Unbleached pure cotton', 'Steady upright flame', 'Hand-rolled by women SHGs'],
+    howToUse:
+      'Dip the wick tip lightly in warm cow ghee or sesame oil before placing upright inside your diya.',
+  },
+  {
+    id: 'bilona-a2-cow-ghee-pooja',
+    name: 'Pure Gir Cow A2 Pooja Ghee',
+    subtitle: 'Traditional Cultured Bilona Ghee',
+    category: 'Daily Pooja Samagri',
+    price: 429,
+    mrp: 525,
+    weight: '200 ml',
+    rating: 4.9,
+    reviews: 289,
+    popularity: 92,
+    badge: 'Pure A2',
+    featured: true,
+    origin: 'Saurashtra, Gujarat',
+    image: '/images/cow-ghee.jpg',
+    description:
+      'Slow-churned in earthen pots from cultured curd of free-grazing Gir cows. Burns cleanly with a luminous, steady flame and subtle nutty warmth — ideal for Akhand Jyoti lamps, daily aarti, panchamrit prasad, and havan ahuti.',
+    includedItems: ['Thick glass apothecary jar of golden Bilona A2 ghee'],
+    variants: [
+      { label: '200 ml', price: 429, mrp: 525 },
+      { label: '500 ml', price: 969, mrp: 1190 },
+      { label: '1 Litre', price: 1849, mrp: 2250 },
+    ],
+    purityNotes: ['Clean steady jyoti flame', '100% pure Gir cow milk', 'Zero palm or vanaspati'],
+    howToUse:
+      'Use a clean, dry brass spoon for lighting diyas or offering havan ahuti. Keep sealed in a cool shelf away from direct sunlight.',
+  },
+  {
+    id: 'sacred-21-herb-havan-samagri',
+    name: 'Sacred 21-Herb Havan Samagri',
+    subtitle: 'Aromatic Vedic Fire Offering Blend',
+    category: 'Daily Pooja Samagri',
+    price: 169,
+    mrp: 220,
+    weight: '250g',
+    rating: 4.8,
+    reviews: 215,
+    popularity: 81,
+    badge: 'Natural',
+    featured: false,
+    origin: 'Haridwar & Rishikesh',
+    image: '/images/havan-samagri.jpg',
+    description:
+      'Blended in traditional Vedic proportions with sun-dried pink rose petals, nagarmotha, loban tears, guggal, sandalwood chips, green cardamom, cloves, lotus seeds, and dried tulsi leaves for purifying home homams.',
+    includedItems: [
+      'Unbleached cotton drawstring pouch of 21-herb Havan Samagri',
+      'Complimentary sachet of Bhimseni camphor',
+    ],
+    variants: [
+      { label: '250g', price: 169, mrp: 220 },
+      { label: '500g', price: 299, mrp: 380 },
+      { label: '1 kg', price: 549, mrp: 699 },
+    ],
+    purityNotes: ['No sawdust fillers', 'Sun-dried whole botanicals', 'Small-batch packed'],
+    howToUse:
+      'Moisten slightly with pure cow ghee before offering into the havan kund with "Swaha" chants.',
+  },
+
+  // ——— INCENSE & DHOOP (3 items) ———
+  {
+    id: 'mysore-sandalwood-incense-dhoop',
+    name: 'Mysore Chandan Agarbatti Sticks',
+    subtitle: 'Charcoal-Free Temple Sandalwood Incense',
+    category: 'Incense & Dhoop',
+    price: 189,
+    mrp: 245,
+    weight: '50 Sticks',
+    rating: 4.9,
+    reviews: 368,
+    popularity: 96,
+    badge: 'Bestseller',
+    featured: true,
+    origin: 'Kannauj & Mysuru',
+    image: '/images/incense-dhoop.jpg',
+    description:
+      'Hand-rolled using sacred temple flower petals, pure sandalwood heartwood powder, natural jigat bark binder, and cold-pressed chandan oil. Burns cleanly for 45 minutes with a calming woody aroma — zero charcoal, zero harsh smoke.',
+    includedItems: [
+      'Hand-rolled sandalwood agarbatti sticks',
+      'Mini brushed-brass holder included on 100 & 250 packs',
+    ],
+    variants: [
+      { label: '50 Sticks', price: 189, mrp: 245 },
+      { label: '100 Sticks', price: 349, mrp: 449 },
+      { label: '250 Sticks', price: 799, mrp: 1050 },
+    ],
+    purityNotes: ['100% charcoal-free', '45-min calm burn time', 'Zero chemical dip'],
+    howToUse:
+      'Light the tip gently, fan out the flame, and rest upright in a brass holder inside a ventilated prayer corner.',
+  },
+  {
+    id: 'temple-loban-rose-dhoop-cups',
+    name: 'Temple Loban & Rose Dhoop Cups',
+    subtitle: 'Natural Charcoal-Free Sambrani Cups',
+    category: 'Incense & Dhoop',
+    price: 179,
+    mrp: 230,
+    weight: '12 Cups',
+    rating: 4.8,
+    reviews: 198,
+    popularity: 85,
+    badge: 'New',
+    featured: false,
+    origin: 'Kannauj, Uttar Pradesh',
+    image: '/images/incense-dhoop.jpg',
+    description:
+      'Inspired by serene evening aartis along sacred riverbanks. Crafted from upcycled temple marigold and damask rose petals blended with golden benzoin loban resin and cow-ghee binder.',
+    includedItems: [
+      'Hand-pressed loban & rose sambrani cups',
+      'Heat-resistant terracotta burning saucer',
+    ],
+    variants: [
+      { label: '12 Cups', price: 179, mrp: 230 },
+      { label: '24 Cups', price: 329, mrp: 420 },
+      { label: '48 Cups', price: 599, mrp: 780 },
+    ],
+    purityNotes: ['Upcycled temple flowers', 'Rich calming loban', 'Zero charcoal fillers'],
+    howToUse:
+      'Light the upper rim evenly until glowing amber, then place safely on the enclosed heat-resistant saucer.',
+  },
+  {
+    id: 'guggal-cedarwood-dhoop-cones',
+    name: 'Pure Guggal & Cedarwood Dhoop Cones',
+    subtitle: 'Slow-Burning Ayurvedic Resin Cones',
+    category: 'Incense & Dhoop',
+    price: 159,
+    mrp: 205,
+    weight: '100g',
+    rating: 4.7,
+    reviews: 154,
+    popularity: 77,
+    badge: 'Natural',
+    featured: false,
+    origin: 'Ujjain & Mysuru',
+    image: '/images/incense-dhoop.jpg',
+    description:
+      'Earthy Himalayan cedarwood (Devdar) paired with purifying pure guggal resin and dried herbs. Traditionally burned at dusk to refresh home energy and invite quiet focus before evening prayers.',
+    includedItems: ['Hand-shaped pyramid dhoop cones with brass ash plate'],
+    variants: [
+      { label: '100g', price: 159, mrp: 205 },
+      { label: '250g', price: 359, mrp: 465 },
+      { label: '500g', price: 669, mrp: 860 },
+    ],
+    purityNotes: ['Pure guggal resin', 'Bamboo-free cones', 'Purifying evening aroma'],
+    howToUse:
+      'Ignite the pointed tip until glowing, blow gently, and set on the brass plate away from drafts.',
+  },
+
+  // ——— BRASS DIYAS & IDOLS (4 items) ———
+  {
+    id: 'antique-brass-aarti-thali',
+    name: 'Antique Brass Aarti Thali Set',
+    subtitle: 'Hand-Etched Solid Brass Puja Plate',
+    category: 'Brass Diyas & Idols',
+    price: 949,
+    mrp: 1249,
+    weight: '7.5" Set',
+    rating: 4.9,
+    reviews: 236,
+    popularity: 94,
+    badge: 'Pure Brass',
+    featured: true,
+    origin: 'Moradabad Artisan Guild',
+    image: '/images/brass-aarti-thali.jpg',
+    description:
+      'An heirloom-weight solid brass aarti thali etched with delicate floral motifs. Includes a lotus oil diya, sweet-toned handheld ghanti bell, and twin brass katori bowls for kumkum and haldi.',
+    includedItems: [
+      'Hand-etched solid brass pooja plate',
+      'Fluted brass oil diya lamp',
+      'Resonant mini brass ghanti (bell)',
+      '2 nested brass katori bowls for haldi & kumkum',
+    ],
+    variants: [
+      { label: '7.5" Set', price: 949, mrp: 1249 },
+      { label: '9.5" Set', price: 1249, mrp: 1599 },
+      { label: '11.5" Grand', price: 1899, mrp: 2399 },
+    ],
+    purityNotes: ['Solid virgin brass', 'Hand-etched finish', 'Heirloom balanced weight'],
+    howToUse:
+      'Wipe clean with a soft dry cloth after aarti. Restore warm golden luster monthly with gentle pitambari or lemon-salt paste.',
+  },
+  {
+    id: 'antique-brass-ganesh-idol',
+    name: 'Handcrafted Brass Vignaharta Ganesha',
+    subtitle: 'Seated on Carved Lotus Pedestal',
+    category: 'Brass Diyas & Idols',
+    price: 1199,
+    mrp: 1549,
+    weight: '4 inch',
+    rating: 5.0,
+    reviews: 179,
+    popularity: 93,
+    badge: 'Artisan Made',
+    featured: true,
+    origin: 'Kumbakonam, Tamil Nadu',
+    image: '/images/brass-ganesh.jpg',
+    description:
+      'Cast by fifth-generation sthapati artisans using the traditional lost-wax method. Lord Ganesha sits serenely on a double-petal lotus pedestal holding modak and blessings — timeless warmth for any home mandir or study desk.',
+    includedItems: [
+      'Solid antique brass Lord Ganesha murti',
+      'Velvet-lined protective keepsake box',
+      'Brass care & sthapana note',
+    ],
+    variants: [
+      { label: '4 inch', price: 1199, mrp: 1549 },
+      { label: '5.5 inch', price: 1699, mrp: 2199 },
+      { label: '8 inch', price: 3299, mrp: 3999 },
+    ],
+    purityNotes: ['Lost-wax artisan cast', 'Heavy solid brass', 'Antique heirloom patina'],
+    howToUse:
+      'Ideal for daily abhishekam, Griha Pravesh gifting, and festive mandir installations. Wipe dry with cotton after holy water baths.',
+  },
+  {
+    id: 'hammered-copper-kalash-lota',
+    name: 'Hammered Copper-Brass Kalash Lota',
+    subtitle: 'Traditional Mangal Kalash with Mauli',
+    category: 'Brass Diyas & Idols',
+    price: 549,
+    mrp: 699,
+    weight: '400 ml',
+    rating: 4.8,
+    reviews: 162,
+    popularity: 82,
+    badge: 'Sacred Craft',
+    featured: false,
+    origin: 'Varanasi Metalcraft',
+    image: '/images/copper-kalash.jpg',
+    description:
+      'Hand-hammered pure copper kalash accented with a gleaming antique brass rim for strength and timeless beauty. Essential for Kalash Sthapana, Surya Arghya, and festive welcome rituals.',
+    includedItems: [
+      'Hammered copper & brass kalash lota',
+      'Sacred red-yellow mauli cotton kalava roll',
+    ],
+    variants: [
+      { label: '400 ml', price: 549, mrp: 699 },
+      { label: '600 ml', price: 699, mrp: 899 },
+      { label: '1 Litre', price: 1099, mrp: 1399 },
+    ],
+    purityNotes: ['Food-safe pure copper', 'Hand-hammered dimples', 'Sturdy brass collar'],
+    howToUse:
+      'Tie the mauli thread around the neck, fill with water and haldi-akshat, and top with fresh mango leaves and coconut.',
+  },
+  {
+    id: 'solid-brass-lotus-diya-pair',
+    name: 'Solid Brass Lotus Pooja Diya Pair',
+    subtitle: 'Heavy Base Traditional Oil Lamps',
+    category: 'Brass Diyas & Idols',
+    price: 449,
+    mrp: 580,
+    weight: '3.5 inch Pair',
+    rating: 4.9,
+    reviews: 204,
+    popularity: 87,
+    badge: 'Festival Favourite',
+    featured: false,
+    origin: 'Aligarh & Moradabad',
+    image: '/images/brass-aarti-thali.jpg',
+    description:
+      'Gracefully sculpted lotus petals rise from a wide, tip-resistant weighted base so your ghee lamp glows steadily through morning aarti, Navratri, and Diwali evenings.',
+    includedItems: [
+      'Pair of solid antique brass lotus diyas',
+      '20 complimentary round cotton phool battis',
+    ],
+    variants: [
+      { label: '3.5" Pair', price: 449, mrp: 580 },
+      { label: '5" Pair', price: 749, mrp: 960 },
+      { label: '6.5" Grand Pair', price: 1149, mrp: 1480 },
+    ],
+    purityNotes: ['Heavy weighted base', 'Deep ghee reservoir', 'Pure solid brass'],
+    howToUse:
+      'Place on a brass plate or marble altar surface, fill with A2 cow ghee or til oil, and light with cotton phool batti.',
+  },
+
+  // ——— COMPLETE POOJA KITS (4 items) ———
+  {
+    id: 'sampoorna-ganesh-pooja-kit',
+    name: 'Ganesh Pooja Kit',
+    subtitle: 'Complete Sampoorna Ritual Samagri Box',
+    category: 'Complete Pooja Kits',
+    price: 899,
+    mrp: 1199,
+    weight: '18 Items',
+    rating: 4.9,
+    reviews: 342,
+    popularity: 99,
+    badge: 'Bestseller',
+    featured: true,
+    isKit: true,
+    origin: 'Pune & Nashik, Maharashtra',
+    image: '/images/pooja-kit-box.jpg',
+    description:
+      'Thoughtfully curated for Ganesh Chaturthi, Sankashti, and auspicious new beginnings. Presented in a keepsake maroon-and-gold lined rigid box with every pure essential neatly compartmentalised — plus a printed Marathi & English Pooja Vidhi guide.',
+    includedItems: [
+      'Hand-cast antique brass diya with cotton wicks',
+      'Pure Haldi-based Kumkum (50g) in glass jar',
+      'Salem Turmeric Haldi Powder (50g) in glass jar',
+      'Sacred Red-Gold Mauli / Kalava thread roll',
+      'Natural Sandalwood Agarbatti bundle (30 sticks)',
+      'Pure Bhimseni Camphor crystals (40g)',
+      'Dried organic marigold petals & Akshat rice',
+      'Printed 16-step Ganesh Pooja Vidhi booklet',
+    ],
+    variants: [
+      { label: '18 Items', price: 899, mrp: 1199 },
+      { label: '24 Items', price: 1299, mrp: 1699 },
+      { label: 'Deluxe + Idol', price: 2199, mrp: 2799 },
+    ],
+    purityNotes: ['Pandit-approved list', 'Temple-grade fresh batch', 'Gift-ready keepsake box'],
+    howToUse:
+      'Unbox beside your altar, arrange the brass diya and tilak jars on your pooja thali, and follow the enclosed Ganesh Sthapana & Aarti guide.',
+  },
+  {
+    id: 'satyanarayan-katha-samagri-kit',
+    name: 'Satyanarayan Kit',
+    subtitle: 'Pandit-Approved Katha Samagri Box',
+    category: 'Complete Pooja Kits',
+    price: 1399,
+    mrp: 1799,
+    weight: '24 Items',
+    rating: 4.9,
+    reviews: 168,
+    popularity: 91,
+    badge: 'Complete Kit',
+    featured: false,
+    isKit: true,
+    origin: 'Nashik & Varanasi',
+    image: '/images/havan-samagri.jpg',
+    description:
+      'Prepared in consultation with Vedic priests so your family can celebrate Purnima, anniversaries, or Thanksgiving without last-minute market runs. Every dry ingredient, herb, vastra, and offering is labelled in order of the katha.',
+    includedItems: [
+      'Pure Havan Samagri (500g) & dry loban',
+      'Kumkum, Haldi, Chandan, Abir & Gulal jars',
+      'Dry fruits prasad mix, mishri & panchamrit sugar',
+      'Red & yellow altar vastra cloths + Janeu pair',
+      'Copper kalash mauli, supari (11 pcs) & clove-cardamom',
+      'Pure cow ghee (200ml) + 100 cotton wicks',
+      'Sandalwood agarbatti & Bhimseni camphor',
+      'Printed Satyanarayan Katha checklist',
+    ],
+    variants: [
+      { label: '24 Items', price: 1399, mrp: 1799 },
+      { label: '30 Items', price: 1799, mrp: 2299 },
+      { label: 'Grand + Kalash', price: 2299, mrp: 2899 },
+    ],
+    purityNotes: ['Pandit-verified checklist', 'Labelled by ritual order', 'Zero fillers or additives'],
+    howToUse:
+      'Open the numbered pouches sequentially as your priest guides each sankalp, kalash sthapana, and katha adhyaya.',
+  },
+  {
+    id: 'griha-pravesh-vastu-kit',
+    name: 'Griha Pravesh Kit',
+    subtitle: 'Vastu Shanti & New Home Blessing Box',
+    category: 'Complete Pooja Kits',
+    price: 1599,
+    mrp: 2099,
+    weight: '26 Items',
+    rating: 4.9,
+    reviews: 147,
+    popularity: 89,
+    badge: 'New Home Special',
+    featured: false,
+    isKit: true,
+    origin: 'Pune & Haridwar',
+    image: '/images/copper-kalash.jpg',
+    description:
+      'An auspicious beginning for your new home. Brings together Navgraha samidha wood sticks, 21-herb havan samagri, toran mauli, pure A2 ghee, brass diya, sacred Gangajal bottle, and all kumkum-haldi-chandan essentials in one orderly box.',
+    includedItems: [
+      '21-Herb Vedic Havan Samagri (500g) & Navgraha wood',
+      'Pure Gir Cow A2 Ghee (200ml) & cotton wicks',
+      'Pure Kumkum, Haldi, Chandan, Roli & Akshat',
+      'Sacred Gangajal sealed bottle & Kannauj rose water',
+      'Red-yellow altar cloths, Janeu, Supari & Mauli',
+      'Pure Bhimseni Camphor & sandalwood dhoop',
+      'Hand-drawn Griha Pravesh & Vastu checklist',
+    ],
+    variants: [
+      { label: '26 Items', price: 1599, mrp: 2099 },
+      { label: '34 Items', price: 2199, mrp: 2799 },
+      { label: 'Complete + Kund', price: 2999, mrp: 3699 },
+    ],
+    purityNotes: ['Complete Vastu & homam set', 'Fresh aromatic herbs', 'Gift-ready keepsake crate'],
+    howToUse:
+      'Ideal to carry on moving day — place by the main doorway and altar before starting Kalash Sthapana and Vastu Havan.',
+  },
+  {
+    id: 'diwali-lakshmi-kuber-kit',
+    name: 'Diwali Kit',
+    subtitle: 'Subh Deepavali Lakshmi-Ganesh Pooja Box',
+    category: 'Complete Pooja Kits',
+    price: 1199,
+    mrp: 1599,
+    weight: '22 Items',
+    rating: 4.9,
+    reviews: 311,
+    popularity: 98,
+    badge: 'Festival Special',
+    featured: true,
+    isKit: true,
+    origin: 'Jaipur & Pune',
+    image: '/images/brass-aarti-thali.jpg',
+    description:
+      'Invoke warmth, auspiciousness, and prosperity into your home this Diwali. Includes Gomti chakras, kamal gatta lotus seeds, kauri shells, solid brass diyas, pure kumkum-haldi-kesar, fragrant sandalwood dhoop, and red velvet altar aasan.',
+    includedItems: [
+      '2 handcrafted brass diyas & 100 cotton wicks',
+      '11 Gomti Chakras, 11 Kauri Shells & Kamal Gatta',
+      'Red velvet auspicious altar cloth (Aasan)',
+      'Kumkum, Haldi, Roli, Akshat & Chandan jars',
+      'Bhimseni camphor & sandalwood dhoop cones',
+      'Pure ghee jar (150ml) & saffron strands',
+      'Lakshmi-Ganesh Pooja Vidhi booklet',
+    ],
+    variants: [
+      { label: '18 Items', price: 1199, mrp: 1599 },
+      { label: '24 Items', price: 1699, mrp: 2199 },
+      { label: 'Royal + Brass Diya', price: 2499, mrp: 3199 },
+    ],
+    purityNotes: ['Auspicious authentic charms', 'Festive gift sleeve included', 'Bulk corporate gifting ready'],
+    howToUse:
+      'Spread the red velvet aasan facing East or North, arrange the brass diyas and sacred charms, and follow the enclosed Shubh Muhurat guide.',
+  },
+]
+
+export const POOJA_KITS = PRODUCTS.filter((product) => product.isKit)
+
+export const TRUST_PILLARS = [
+  {
+    title: 'Pure Ingredients',
+    description:
+      'Lead-free turmeric kumkum, charcoal-free incense, pine-derived Bhimseni camphor, and cultured A2 cow ghee — zero synthetic dyes or fillers.',
+  },
+  {
+    title: 'Complete Kits',
+    description:
+      'Pandit-approved Ganesh, Satyanarayan, Griha Pravesh, and Diwali boxes packed sequentially with printed ritual checklists.',
+  },
+  {
+    title: 'Same-Day Dispatch',
+    description:
+      'Orders placed before 2:00 PM IST leave our Pune warehouse the very same day in cushioned, moisture-safe packaging.',
+  },
+  {
+    title: 'Bulk Orders',
+    description:
+      'Dedicated wholesale pricing and custom gift sleeves for weddings, temple trusts, Griha Pravesh favours, and corporate Diwali hampers.',
+  },
+]
+
+export const TESTIMONIALS = [
+  {
+    id: 't1',
+    name: 'Meera Kulkarni',
+    city: 'Pune',
+    rating: 5,
+    product: 'Ganesh Pooja Kit',
+    quote:
+      'Every single item arrived fresh, fragrant, and neatly labelled. Opening the maroon-and-gold kit genuinely felt like bringing a temple shop home before Ganesh Chaturthi.',
+  },
+  {
+    id: 't2',
+    name: 'Raghavendra Iyer',
+    city: 'Bengaluru',
+    rating: 5,
+    product: 'Antique Brass Aarti Thali Set',
+    quote:
+      'The weight of the brass and the clarity of the little ghanti bell reminded me of my grandmother’s mandir. Beautifully packed and dispatched the very next morning.',
+  },
+  {
+    id: 't3',
+    name: 'Anjali Deshmukh',
+    city: 'Mumbai',
+    rating: 5,
+    product: 'Mysore Chandan Agarbatti Sticks',
+    quote:
+      'Finally found agarbatti that does not give a headache! Pure warm sandalwood scent that lingers softly through the evening aarti without harsh charcoal smoke.',
+  },
+]
+
+export const FAQS = [
+  {
+    q: 'Are your kumkum and haldi safe for daily forehead tilak?',
+    a: 'Yes. Our kumkum is traditionally crafted using pure Salem turmeric root and food-grade lime with zero lead, synthetic dyes, or chalk fillers — gentle on sensitive skin.',
+  },
+  {
+    q: 'How quickly do you deliver orders across India?',
+    a: 'Orders placed before 2:00 PM IST dispatch the same business day from our Pune warehouse. Metro cities receive deliveries in 2–3 days and other pin codes in 4–6 days. Free shipping applies on orders above ₹999.',
+  },
+  {
+    q: 'Do you take bulk orders for weddings, temples, or corporate Diwali gifting?',
+    a: 'Yes! We curate custom-branded Pooja Kits, brass diya hampers, and temple havan samagri in bulk with dedicated pricing. Reach out through the Contact page form for a tailored quote within 24 hours.',
+  },
+  {
+    q: 'How should I care for my antique brass diyas and idols?',
+    a: 'Wipe with a soft, dry cotton cloth after daily worship. Once a month, gently cleanse with natural lemon-and-tamarind or pitambari powder to restore a warm heirloom glow.',
+  },
+]
+
+export function formatINR(amount) {
+  return `₹${Number(amount || 0).toLocaleString('en-IN')}`
+}
