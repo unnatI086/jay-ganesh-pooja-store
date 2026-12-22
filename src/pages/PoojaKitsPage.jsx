@@ -4,6 +4,7 @@ import SectionHeader from '../components/SectionHeader'
 import { useCart } from '../context/CartContext'
 import { useProducts } from '../context/ProductContext'
 import { formatINR } from '../data/products'
+import { assetUrl } from '../utils/assetUrl'
 
 export default function PoojaKitsPage() {
   const { addToCart } = useCart()
@@ -46,7 +47,7 @@ export default function PoojaKitsPage() {
                   }`}
                 >
                   <img
-                    src={kit.image}
+                    src={assetUrl(kit.image)}
                     alt={kit.name}
                     className="h-full w-full object-cover"
                   />

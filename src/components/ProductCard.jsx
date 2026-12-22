@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { Check, ShoppingBag, Sparkles, Star } from 'lucide-react'
 import { useCart } from '../context/CartContext'
 import { formatINR } from '../data/products'
+import { assetUrl } from '../utils/assetUrl'
 
 export default function ProductCard({ product }) {
   const { addToCart } = useCart()
@@ -38,7 +39,7 @@ export default function ProductCard({ product }) {
       >
         {product.image && !imgFailed ? (
           <img
-            src={product.image}
+            src={assetUrl(product.image)}
             alt={`${product.name} (${activeVariant.label})`}
             loading="lazy"
             onError={() => setImgFailed(true)}

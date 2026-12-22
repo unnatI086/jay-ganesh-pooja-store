@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, Heart, Leaf, MapPin, ShieldCheck } from 'lucide-react'
 import SectionHeader from '../components/SectionHeader'
+import { assetUrl } from '../utils/assetUrl'
 
 const SOURCING_TOWNS = [
   {
@@ -69,7 +70,7 @@ export default function AboutPage() {
 
           <div className="overflow-hidden rounded-3xl border border-[#EDE2D2] bg-white shadow-lg shadow-[#7C2D12]/8">
             <img
-              src="/images/brass-ganesh.jpg"
+              src={assetUrl('/images/brass-ganesh.jpg')}
               alt="Handcrafted antique brass Lord Ganesha idol with marigold flowers"
               className="aspect-square w-full object-cover"
             />

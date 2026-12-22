@@ -5,6 +5,7 @@ import BrandLogo from './BrandLogo'
 import { useCart } from '../context/CartContext'
 import { useProducts } from '../context/ProductContext'
 import { formatINR } from '../data/products'
+import { assetUrl } from '../utils/assetUrl'
 
 const NAV_LINKS = [
   { to: '/', label: 'Home', end: true },
@@ -184,7 +185,7 @@ export default function Navbar() {
                               className="flex items-center gap-3 px-4 py-2.5 transition hover:bg-[#FFFBF5]"
                             >
                               <img
-                                src={product.image}
+                                src={assetUrl(product.image)}
                                 alt={product.name}
                                 className="h-11 w-11 shrink-0 rounded-lg border border-[#F0E4D4] object-cover"
                               />

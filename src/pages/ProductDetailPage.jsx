@@ -16,6 +16,7 @@ import ProductCard from '../components/ProductCard'
 import { useCart } from '../context/CartContext'
 import { useProducts } from '../context/ProductContext'
 import { formatINR } from '../data/products'
+import { assetUrl } from '../utils/assetUrl'
 
 export default function ProductDetailPage() {
   const { id } = useParams()
@@ -101,7 +102,7 @@ function ProductDetailContent({ id }) {
           <div className="lg:col-span-6">
             <div className="relative overflow-hidden rounded-3xl border border-[#EDE2D2] bg-[#FAF4EC]">
               <img
-                src={product.image}
+                src={assetUrl(product.image)}
                 alt={product.name}
                 className="aspect-square w-full object-cover"
               />

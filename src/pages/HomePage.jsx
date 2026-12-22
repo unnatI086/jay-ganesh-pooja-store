@@ -15,6 +15,7 @@ import ProductCard from '../components/ProductCard'
 import SectionHeader from '../components/SectionHeader'
 import { useCart } from '../context/CartContext'
 import { useProducts } from '../context/ProductContext'
+import { assetUrl } from '../utils/assetUrl'
 import {
   CATEGORIES,
   TESTIMONIALS,
@@ -39,7 +40,7 @@ export default function HomePage() {
       <section className="relative overflow-hidden border-b border-[#EDE2D2] bg-[#FAF3E8]">
         <div className="absolute inset-0">
           <img
-            src="/images/hero-pooja.jpg"
+            src={assetUrl('/images/hero-pooja.jpg')}
             alt="Traditional Indian pooja essentials with glowing brass diyas, marigold flowers, kumkum, haldi, and sandalwood"
             className="h-full w-full object-cover object-[72%_center] sm:object-center"
           />
@@ -128,7 +129,7 @@ export default function HomePage() {
               >
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#FAF4EC]">
                   <img
-                    src={category.image}
+                    src={assetUrl(category.image)}
                     alt={category.name}
                     loading="lazy"
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
@@ -222,7 +223,7 @@ export default function HomePage() {
             <div className="grid items-center lg:grid-cols-2">
               <div className="relative aspect-square overflow-hidden bg-[#FAF4EC] lg:aspect-auto lg:h-full">
                 <img
-                  src={heroKit.image}
+                  src={assetUrl(heroKit.image)}
                   alt={heroKit.name}
                   className="h-full w-full object-cover"
                 />

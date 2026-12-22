@@ -24,6 +24,7 @@ import { ADMIN_DEMO_PASSWORD, ADMIN_SESSION_KEY } from '../config'
 import { useCart } from '../context/CartContext'
 import { useProducts } from '../context/ProductContext'
 import { formatINR } from '../data/products'
+import { assetUrl } from '../utils/assetUrl'
 import {
   ORDER_STATUSES,
   buildCustomerWhatsAppReplyUrl,
@@ -595,7 +596,7 @@ export default function AdminPage() {
                           <td className="px-4 py-3">
                             <div className="flex items-center gap-3">
                               <img
-                                src={product.image}
+                                src={assetUrl(product.image)}
                                 alt={product.name}
                                 className="h-12 w-12 shrink-0 rounded-xl border border-[#EDE2D2] bg-[#FAF4EC] object-cover"
                               />

@@ -14,6 +14,7 @@ import {
 import { FREE_SHIPPING_THRESHOLD, useCart } from '../context/CartContext'
 import { formatINR } from '../data/products'
 import { buildWhatsAppOrderUrl, saveOrder } from '../utils/orders'
+import { assetUrl } from '../utils/assetUrl'
 
 export default function CartDrawer() {
   const {
@@ -173,7 +174,7 @@ export default function CartDrawer() {
                     className="h-20 w-20 shrink-0 overflow-hidden rounded-xl bg-[#FAF4EC]"
                   >
                     <img
-                      src={item.image}
+                      src={assetUrl(item.image)}
                       alt={item.name}
                       className="h-full w-full object-cover"
                     />

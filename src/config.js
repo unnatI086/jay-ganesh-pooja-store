@@ -1,7 +1,6 @@
 // Central store configuration for Jay Ganesh Pooja Samagri
-// Replace with your real WhatsApp number (include country code, no "+" or spaces).
-// Example for India: "919822011223"
-export const STORE_WHATSAPP_NUMBER = '91XXXXXXXXXX'
+// Store WhatsApp number (country code, no "+" or spaces).
+export const STORE_WHATSAPP_NUMBER = '917863845455'
 
 export const STORE_NAME = 'Jay Ganesh Pooja Samagri'
 

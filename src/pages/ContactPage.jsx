@@ -51,8 +51,8 @@ export default function ContactPage() {
               {
                 icon: Phone,
                 title: 'Phone & WhatsApp Support',
-                content: '+91 98220 11223',
-                href: 'tel:+919822011223',
+                content: '+91 78638 45455',
+                href: 'tel:+917863845455',
               },
               {
                 icon: Mail,

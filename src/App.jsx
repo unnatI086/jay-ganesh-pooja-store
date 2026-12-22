@@ -1,4 +1,4 @@
-import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { HashRouter, Route, Routes } from 'react-router-dom'
 import { CartProvider } from './context/CartContext'
 import { ProductProvider } from './context/ProductContext'
 import Navbar from './components/Navbar'
@@ -17,7 +17,7 @@ import AdminPage from './pages/AdminPage'
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <ProductProvider>
         <CartProvider>
           <ScrollToTop />
@@ -42,6 +42,6 @@ export default function App() {
           </div>
         </CartProvider>
       </ProductProvider>
-    </BrowserRouter>
+    </HashRouter>
   )
 }

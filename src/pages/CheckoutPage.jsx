@@ -15,6 +15,7 @@ import {
 } from 'lucide-react'
 import { useCart } from '../context/CartContext'
 import { formatINR } from '../data/products'
+import { assetUrl } from '../utils/assetUrl'
 import {
   buildWhatsAppOrderMessage,
   buildWhatsAppOrderUrl,
@@ -490,7 +491,7 @@ export default function CheckoutPage() {
               {items.map((item) => (
                 <li key={item.cartKey} className="flex items-center gap-3 py-3">
                   <img
-                    src={item.image}
+                    src={assetUrl(item.image)}
                     alt={item.name}
                     className="h-14 w-14 shrink-0 rounded-xl border border-[#F0E4D4] object-cover"
                   />

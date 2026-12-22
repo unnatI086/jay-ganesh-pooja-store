@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { ChevronDown, Plus, Trash2, X } from 'lucide-react'
 import { CATEGORIES } from '../data/products'
+import { assetUrl } from '../utils/assetUrl'
 
 const PRODUCT_CATEGORIES = CATEGORIES.filter((c) => c.id !== 'all').map((c) => c.id)
 
@@ -206,7 +207,7 @@ export default function ProductFormModal({ initialProduct = null, onClose, onSav
             <label className="mb-1.5 block text-xs font-semibold text-[#5C4336]">Image URL</label>
             <div className="flex gap-3">
               <img
-                src={image || '/images/pooja-kit-box.jpg'}
+                src={assetUrl(image || '/images/pooja-kit-box.jpg')}
                 alt="Preview"
                 className="h-14 w-14 shrink-0 rounded-xl border border-[#EDE2D2] bg-[#FAF4EC] object-cover"
               />

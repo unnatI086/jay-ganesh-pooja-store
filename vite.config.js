@@ -2,8 +2,9 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { defineConfig } from 'vite'
 
-// https://vite.dev/config/
+// Use repo subpath automatically when building on GitHub Actions for GitHub Pages
 export default defineConfig({
+  base: process.env.GITHUB_ACTIONS ? '/jay-ganesh-pooja-store/' : '/',
   plugins: [react(), tailwindcss()],
   server: {
     port: 3000,
