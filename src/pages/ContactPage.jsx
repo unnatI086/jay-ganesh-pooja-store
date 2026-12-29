@@ -29,7 +29,7 @@ export default function ContactPage() {
             Namaste · We’re Here to Help
           </p>
           <h1 className="mt-3 font-serif text-4xl font-bold text-[#7C2D12] sm:text-5xl">
-            Contact Jay Ganesh
+            Contact SETTU RITUALS
           </h1>
           <p className="mx-auto mt-3 max-w-xl text-base text-[#6E5547]">
             Questions about a samagri list, delivery timing, wedding favours, or bulk temple orders?
@@ -56,9 +56,8 @@ export default function ContactPage() {
               },
               {
                 icon: Mail,
-                title: 'Email Us',
-                content: 'namaste@jayganeshsamagri.in',
-                href: 'mailto:namaste@jayganeshsamagri.in',
+                title: 'WhatsApp & Orders',
+                content: 'Message us directly from Cart or Checkout on WhatsApp',
               },
               {
                 icon: Clock,

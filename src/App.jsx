@@ -9,6 +9,7 @@ import ScrollToTop from './components/ScrollToTop'
 import HomePage from './pages/HomePage'
 import ShopPage from './pages/ShopPage'
 import PoojaKitsPage from './pages/PoojaKitsPage'
+import LearnPage from './pages/LearnPage'
 import ProductDetailPage from './pages/ProductDetailPage'
 import AboutPage from './pages/AboutPage'
 import ContactPage from './pages/ContactPage'
@@ -21,13 +22,14 @@ export default function App() {
       <ProductProvider>
         <CartProvider>
           <ScrollToTop />
-          <div className="flex min-h-screen flex-col bg-[#FFFBF5] text-[#3B261C]">
+          <div className="flex min-h-screen flex-col bg-[#FAF2E6] text-[#421C14]">
             <Navbar />
             <main className="flex-1">
               <Routes>
                 <Route path="/" element={<HomePage />} />
                 <Route path="/shop" element={<ShopPage />} />
                 <Route path="/pooja-kits" element={<PoojaKitsPage />} />
+                <Route path="/learn" element={<LearnPage />} />
                 <Route path="/product/:id" element={<ProductDetailPage />} />
                 <Route path="/about" element={<AboutPage />} />
                 <Route path="/contact" element={<ContactPage />} />

@@ -137,8 +137,8 @@ export default function CheckoutPage() {
           <p className="mt-5 text-xs font-semibold uppercase tracking-[0.2em] text-[#D97706]">
             Shubh Order Recorded
           </p>
-          <h1 className="mt-2 font-serif text-3xl font-bold text-[#7C2D12]">
-            Ganpati Bappa Morya!
+          <h1 className="mt-2 font-serif text-3xl font-bold text-[#521810]">
+            Thank You for Your Order
           </h1>
           <p className="mt-3 text-sm leading-relaxed text-[#5C4336]">
             {orderPlaced.customer?.fullName ? (
@@ -275,7 +275,7 @@ export default function CheckoutPage() {
             </Link>
           </div>
           <p className="mt-4 text-[11px] italic text-[#9A7D6A]">
-            Order saved locally in your browser history (localStorage: jay_ganesh_orders).
+            Order saved locally in your browser history (localStorage: settu_rituals_orders).
           </p>
         </div>
       </div>
