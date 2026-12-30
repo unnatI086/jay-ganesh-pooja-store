@@ -264,7 +264,7 @@ export default function AdminPage() {
         <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-8 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D97706]">
-              SETTU RITUALS Control Panel
+              Jay Ganesh Control Panel
             </p>
             <h1 className="mt-1 font-serif text-3xl font-bold text-[#7C2D12]">
               Admin Dashboard

@@ -50,7 +50,7 @@ export default function AboutPage() {
               Bringing Temple-Town Sanctity to Modern Homes
             </h1>
             <p className="mt-5 text-base leading-relaxed text-[#5C4336]">
-              SETTU RITUALS began with a simple observation: finding genuinely pure kumkum,
+              Jay Ganesh began with a simple observation: finding genuinely pure kumkum,
               unadulterated havan herbs, and charcoal-free sandalwood incense shouldn’t require
               searching across crowded markets or settling for dyed synthetic packets.
             </p>

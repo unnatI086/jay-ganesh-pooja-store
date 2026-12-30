@@ -23,7 +23,7 @@ export default function PoojaKitsPage() {
             Complete Pooja Kits
           </h1>
           <p className="mx-auto mt-3 max-w-2xl text-base leading-relaxed text-[#6E5547]">
-            Skip the last-minute market run. Each SETTU RITUALS kit arrives pre-measured, freshly
+            Skip the last-minute market run. Each Jay Ganesh kit arrives pre-measured, freshly
             sealed, and accompanied by a printed step-by-step ritual checklist.
           </p>
         </div>

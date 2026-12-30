@@ -1,30 +1,29 @@
 @import "tailwindcss";
 
 @theme {
-  --color-cream: #FAF2E6;
-  --color-ivory: #FDF8F0;
-  --color-parchment: #F3E4CE;
-  --color-sand: #E9D5B9;
-  --color-terracotta: #963B20;
-  --color-terracotta-deep: #7B2C15;
-  --color-maroon: #591C12;
-  --color-maroon-deep: #43130B;
-  --color-gold: #C29149;
-  --color-gold-soft: #E5C896;
-  --color-espresso: #421C14;
-  --color-taupe: #6E5042;
-  --color-border-warm: #E4D0B6;
+  --color-cream: #FFFBF5;
+  --color-parchment: #FAF3E8;
+  --color-sand: #F3E8D8;
+  --color-maroon: #7C2D12;
+  --color-maroon-deep: #5C1F0C;
+  --color-burgundy: #800020;
+  --color-burgundy-deep: #5E0017;
+  --color-marigold: #D97706;
+  --color-marigold-light: #F59E0B;
+  --color-marigold-soft: #FEF3C7;
+  --color-espresso: #3B261C;
+  --color-taupe: #6E5547;
+  --color-border-warm: #EDE2D2;
 
-  --font-serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
-  --font-display: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
   --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #FAF2E6;
-    color: #421C14;
+    background-color: #FFFBF5;
+    color: #3B261C;
     font-family: var(--font-sans);
   }
 
@@ -37,20 +36,15 @@
   }
 }
 
-/* Subtle warm heritage dot/lotus backdrop */
+/* Subtle warm heritage pattern for banner accents */
 .bg-lotus-subtle {
-  background-image: radial-gradient(circle at 1px 1px, rgba(150, 59, 32, 0.055) 1px, transparent 0);
+  background-image: radial-gradient(circle at 1px 1px, rgba(124, 45, 18, 0.06) 1px, transparent 0);
   background-size: 24px 24px;
 }
 
 .bg-marquee-pattern {
-  background-image: radial-gradient(circle at 1px 1px, rgba(229, 200, 150, 0.16) 1px, transparent 0);
+  background-image: radial-gradient(circle at 1px 1px, rgba(245, 158, 11, 0.14) 1px, transparent 0);
   background-size: 22px 22px;
-}
-
-/* Subtle warm paper grain gradient for luxury Indian look */
-.bg-warm-canvas {
-  background: linear-gradient(135deg, #FBF4E9 0%, #F4E6D2 50%, #F8EEDF 100%);
 }
 
 /* Smooth custom scrollbar */
@@ -59,14 +53,14 @@
   height: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #F3E4CE;
+  background: #FAF3E8;
 }
 ::-webkit-scrollbar-thumb {
-  background: #C9AF8E;
+  background: #D6C3AC;
   border-radius: 999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #A9865F;
+  background: #B89D7E;
 }
 
 /* Drawer & toast animations */
@@ -109,12 +103,4 @@
 
 .animate-toast-in {
   animation: toastIn 0.25s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-/* Scalloped Indian temple arch frame matching reference hero */
-.temple-arch-frame {
-  border-top-left-radius: 170px 140px;
-  border-top-right-radius: 28px;
-  border-bottom-left-radius: 28px;
-  border-bottom-right-radius: 28px;
 }

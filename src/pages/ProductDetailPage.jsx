@@ -303,7 +303,7 @@ function ProductDetailContent({ id }) {
                   <div className="flex items-start gap-3">
                     <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#D97706]" />
                     <p>
-                      Every SETTU RITUALS product is packed fresh in clean, respectful surroundings
+                      Every Jay Ganesh product is packed fresh in clean, respectful surroundings
                       without synthetic colours, fillers, or harsh chemical fragrances. Damaged in
                       transit? We replace it promptly at zero extra cost.
                     </p>

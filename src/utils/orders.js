@@ -30,26 +30,26 @@ export function peekNextOrderId() {
   try {
     const current = Number(localStorage.getItem(ORDER_COUNTER_KEY))
     if (Number.isFinite(current) && current >= 1000) {
-      return `SR-${current + 1}`
+      return `JG-${current + 1}`
     }
     const existing = getStoredOrders()
     if (existing.length > 0) {
       const nums = existing
-        .map((o) => Number(String(o.orderId || '').replace(/^(SR|JG)-/, '')))
+        .map((o) => Number(String(o.orderId || '').replace('JG-', '')))
         .filter((n) => Number.isFinite(n) && n >= 1000)
       if (nums.length > 0) {
-        return `SR-${Math.max(...nums) + 1}`
+        return `JG-${Math.max(...nums) + 1}`
       }
     }
   } catch {
     // Fallback below
   }
-  return 'SR-1001'
+  return 'JG-1001'
 }
 
 export function allocateNextOrderId() {
   const nextId = peekNextOrderId()
-  const numeric = Number(nextId.replace('SR-', '').replace('JG-', ''))
+  const numeric = Number(nextId.replace('JG-', ''))
   try {
     localStorage.setItem(ORDER_COUNTER_KEY, String(numeric))
   } catch {
@@ -132,7 +132,7 @@ export function normalizeWhatsAppPhone(rawPhone) {
 export function buildCustomerWhatsAppReplyUrl(order) {
   const customerName = order.customer?.fullName?.trim() || 'Devotee'
   const phone = normalizeWhatsAppPhone(order.customer?.phone)
-  const message = `Namaste ${customerName}, your ${STORE_NAME} order #${order.orderId} is ${order.status}! Thank you for shopping with us.`
+  const message = `Namaste ${customerName}, your Jay Ganesh order #${order.orderId} is ${order.status}! Thank you for shopping with us.`
   return `https://wa.me/${phone}?text=${encodeURIComponent(message)}`
 }
 

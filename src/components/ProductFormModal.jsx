@@ -99,7 +99,7 @@ export default function ProductFormModal({ initialProduct = null, onClose, onSav
               {isEditing ? 'Edit Product' : 'Add New Product'}
             </h2>
             <p className="text-xs text-[#8C705F]">
-              Changes sync immediately to the live SETTU RITUALS Shop page.
+              Changes sync immediately to the live Jay Ganesh Shop page.
             </p>
           </div>
           <button

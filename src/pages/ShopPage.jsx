@@ -99,7 +99,7 @@ export default function ShopPage() {
       <section className="bg-lotus-subtle border-b border-[#EDE2D2] bg-[#FAF3E8]">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D97706]">
-            SETTU RITUALS Store
+            Jay Ganesh Store
           </p>
           <h1 className="mt-2 font-serif text-3xl font-bold text-[#7C2D12] sm:text-4xl">
             {activeCategory === 'all' ? 'All Pooja Essentials' : activeCategory}

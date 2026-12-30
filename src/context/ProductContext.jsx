@@ -69,7 +69,7 @@ export function ProductProvider({ children }) {
       image: data.image?.trim() || '/images/pooja-kit-box.jpg',
       description:
         data.description?.trim() ||
-        'Pure temple-grade offering packed fresh in small batches by SETTU RITUALS.',
+        'Pure temple-grade offering packed fresh in small batches by Jay Ganesh Pooja Samagri.',
       includedItems: [primaryVariant.label],
       variants: cleanVariants.length > 0 ? cleanVariants : [primaryVariant],
       purityNotes: ['100% Pure & Natural', 'Packed fresh weekly'],

@@ -2,8 +2,8 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState } 
 
 const CartContext = createContext(null)
 
-const CART_STORAGE_KEY = 'settu_rituals_cart_v1'
-const NOTE_STORAGE_KEY = 'settu_rituals_note_v1'
+const CART_STORAGE_KEY = 'jay_ganesh_cart_v1'
+const NOTE_STORAGE_KEY = 'jay_ganesh_note_v1'
 export const FREE_SHIPPING_THRESHOLD = 999
 export const STANDARD_SHIPPING_FEE = 69
 
