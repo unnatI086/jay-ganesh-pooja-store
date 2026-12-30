@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, NavLink, useNavigate } from 'react-router-dom'
-import { ArrowRight, Menu, Search, ShoppingCart, User, X } from 'lucide-react'
-import BrandLogo, { SmallLotusDivider } from './BrandLogo'
+import { ArrowRight, Menu, Search, ShoppingCart, Sparkles, User, X } from 'lucide-react'
+import BrandLogo from './BrandLogo'
 import { useCart } from '../context/CartContext'
 import { useProducts } from '../context/ProductContext'
 import { formatINR } from '../data/products'
@@ -87,7 +87,7 @@ export default function Navbar() {
       <div className="bg-[#963B20] text-[#FAF2E6]">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2 text-[11.5px] font-medium tracking-wide sm:px-6 sm:text-xs lg:px-8">
           <div className="flex items-center gap-2">
-            <SmallLotusDivider className="h-3.5 w-5 shrink-0" color="#F3DEC0" />
+            <Sparkles className="h-3.5 w-3.5 shrink-0 text-[#F3DEC0]" />
             <span>Tradition</span>
             <span className="text-[#E5C896]/70">•</span>
             <span>Knowledge</span>
@@ -110,8 +110,8 @@ export default function Navbar() {
         aria-label="Primary Navigation"
         className={`relative border-b transition-all duration-200 ${
           isScrolled
-            ? 'border-[#DFCBB0] bg-[#FAF2E6]/96 shadow-sm shadow-[#591C12]/8 backdrop-blur-md'
-            : 'border-[#E9D7BF] bg-[#FBF4E9]'
+            ? 'border-[#DFCBB0] bg-[#FDEDD4]/96 shadow-sm shadow-[#591C12]/8 backdrop-blur-md'
+            : 'border-[#E9D7BF] bg-[#FDEDD4]'
         }`}
       >
         <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">

@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, BookOpen, Check, Sparkles } from 'lucide-react'
-import { SmallLotusDivider } from '../components/BrandLogo'
 import { useProducts } from '../context/ProductContext'
 import { assetUrl } from '../utils/assetUrl'
 
@@ -13,10 +12,8 @@ export default function LearnPage() {
       {/* Header */}
       <section className="bg-warm-canvas border-b border-[#E6D4BC]">
         <div className="mx-auto max-w-7xl px-4 py-14 text-center sm:px-6 lg:px-8">
-          <div className="flex justify-center">
-            <SmallLotusDivider className="h-5 w-8" color="#963B20" />
-          </div>
-          <p className="mt-3 text-xs font-semibold uppercase tracking-[0.2em] text-[#963B20]">
+          <div className="mx-auto mb-3 h-px w-16 bg-[#C29149]" />
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#963B20]">
             Learn &amp; Grow
           </p>
           <h1 className="mt-2 font-serif text-4xl font-semibold text-[#521810] sm:text-5xl">

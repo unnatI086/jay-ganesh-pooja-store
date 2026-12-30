@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Check, MapPin, Phone } from 'lucide-react'
-import BrandLogo, { LotusMark } from './BrandLogo'
+import { Check, MapPin, Phone, Sparkles } from 'lucide-react'
+import BrandLogo from './BrandLogo'
 import { MandalaCorner } from './BotanicalDecor'
 
 const CURRENT_YEAR = new Date().getFullYear()
@@ -37,9 +37,11 @@ export default function Footer() {
         <MandalaCorner className="pointer-events-none absolute -bottom-2 -right-2 h-28 w-28 -scale-x-100" />
 
         <div className="relative mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 py-8 sm:px-6 lg:flex-row lg:px-8">
-          {/* Left: Lotus + Stay Inspired */}
+          {/* Left: Stay Inspired */}
           <div className="flex items-center gap-3 text-center sm:text-left">
-            <LotusMark className="h-10 w-12 shrink-0" stroke="#F3DEC0" />
+            <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#F3DEC0]/45 text-[#F3DEC0]">
+              <Sparkles className="h-5 w-5" />
+            </span>
             <div>
               <h3 className="font-serif text-xl font-semibold text-[#FDF6EC]">Stay Inspired</h3>
               <p className="text-xs text-[#F3DEC0]/90">
